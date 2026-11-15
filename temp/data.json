@@ -8,16 +8,8 @@
     "repository_url": "https://github.com/GoogleChrome/modern-web-guidance-src"
   },
   {
-    "repository_name": "JuliusBrussee/caveman",
-    "repository_url": "https://github.com/JuliusBrussee/caveman"
-  },
-  {
-    "repository_name": "Likely7/Veyra-NRVideo",
-    "repository_url": "https://github.com/Likely7/Veyra-NRVideo"
-  },
-  {
-    "repository_name": "QwenLM/qwen-code",
-    "repository_url": "https://github.com/QwenLM/qwen-code"
+    "repository_name": "NVIDIA/SkillEvaluator",
+    "repository_url": "https://github.com/NVIDIA/SkillEvaluator"
   },
   {
     "repository_name": "Tencent/LoopForge",
@@ -32,10 +24,6 @@
     "repository_url": "https://github.com/alibaba/open-code-review"
   },
   {
-    "repository_name": "ashhart/TensorFold",
-    "repository_url": "https://github.com/ashhart/TensorFold"
-  },
-  {
     "repository_name": "backnotprop/plannotator",
     "repository_url": "https://github.com/backnotprop/plannotator"
   },
@@ -44,19 +32,19 @@
     "repository_url": "https://github.com/dream-num/univer"
   },
   {
-    "repository_name": "louislam/uptime-kuma",
-    "repository_url": "https://github.com/louislam/uptime-kuma"
+    "repository_name": "elementalsouls/Claude-BugHunter",
+    "repository_url": "https://github.com/elementalsouls/Claude-BugHunter"
   },
   {
-    "repository_name": "martin-olivier/airgorah",
-    "repository_url": "https://github.com/martin-olivier/airgorah"
+    "repository_name": "ggml-org/ggml",
+    "repository_url": "https://github.com/ggml-org/ggml"
+  },
+  {
+    "repository_name": "google-labs-code/stitch-skills",
+    "repository_url": "https://github.com/google-labs-code/stitch-skills"
   },
   {
     "repository_name": "tradermonty/claude-trading-skills",
     "repository_url": "https://github.com/tradermonty/claude-trading-skills"
-  },
-  {
-    "repository_name": "we-promise/sure",
-    "repository_url": "https://github.com/we-promise/sure"
   }
 ]
