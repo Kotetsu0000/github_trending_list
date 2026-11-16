@@ -4,16 +4,12 @@
     "repository_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
   },
   {
-    "repository_name": "GoogleChrome/modern-web-guidance-src",
-    "repository_url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+    "repository_name": "DeanChensj/jiangshan-map",
+    "repository_url": "https://github.com/DeanChensj/jiangshan-map"
   },
   {
     "repository_name": "NVIDIA/SkillEvaluator",
     "repository_url": "https://github.com/NVIDIA/SkillEvaluator"
-  },
-  {
-    "repository_name": "Tencent/LoopForge",
-    "repository_url": "https://github.com/Tencent/LoopForge"
   },
   {
     "repository_name": "ag-ui-protocol/ag-ui",
@@ -36,12 +32,28 @@
     "repository_url": "https://github.com/elementalsouls/Claude-BugHunter"
   },
   {
-    "repository_name": "ggml-org/ggml",
-    "repository_url": "https://github.com/ggml-org/ggml"
+    "repository_name": "getarcaneapp/arcane",
+    "repository_url": "https://github.com/getarcaneapp/arcane"
   },
   {
     "repository_name": "google-labs-code/stitch-skills",
     "repository_url": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "repository_name": "google-research/paper-orchestra",
+    "repository_url": "https://github.com/google-research/paper-orchestra"
+  },
+  {
+    "repository_name": "kajisho5/ffmpeg-skill",
+    "repository_url": "https://github.com/kajisho5/ffmpeg-skill"
+  },
+  {
+    "repository_name": "mvanhorn/last30days-skill",
+    "repository_url": "https://github.com/mvanhorn/last30days-skill"
+  },
+  {
+    "repository_name": "sveltejs/svelte",
+    "repository_url": "https://github.com/sveltejs/svelte"
   },
   {
     "repository_name": "tradermonty/claude-trading-skills",
