@@ -1,66 +1,42 @@
 [
   {
-    "repository_name": "HKUDS/CLI-Anything",
-    "repository_url": "https://github.com/HKUDS/CLI-Anything"
+    "repository_name": "ChromeDevTools/chrome-devtools-mcp",
+    "repository_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
   },
   {
-    "repository_name": "Tracer-Cloud/opensre",
-    "repository_url": "https://github.com/Tracer-Cloud/opensre"
+    "repository_name": "Infisical/infisical",
+    "repository_url": "https://github.com/Infisical/infisical"
   },
   {
-    "repository_name": "XiaoYouChR/Ghost-Downloader-3",
-    "repository_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    "repository_name": "TauricResearch/TradingAgents",
+    "repository_url": "https://github.com/TauricResearch/TradingAgents"
   },
   {
-    "repository_name": "cathrynlavery/diagram-design",
-    "repository_url": "https://github.com/cathrynlavery/diagram-design"
+    "repository_name": "Universidade-Livre/ciencia-da-computacao",
+    "repository_url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+  },
+  {
+    "repository_name": "andrewyng/openworker",
+    "repository_url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "repository_name": "bitcoin/bitcoin",
+    "repository_url": "https://github.com/bitcoin/bitcoin"
   },
   {
     "repository_name": "cursor/plugins",
     "repository_url": "https://github.com/cursor/plugins"
   },
   {
-    "repository_name": "elementalsouls/Claude-BugHunter",
-    "repository_url": "https://github.com/elementalsouls/Claude-BugHunter"
+    "repository_name": "mattpocock/skills",
+    "repository_url": "https://github.com/mattpocock/skills"
   },
   {
-    "repository_name": "firecrawl/firecrawl",
-    "repository_url": "https://github.com/firecrawl/firecrawl"
+    "repository_name": "ravindu644/Droidspaces-OSS",
+    "repository_url": "https://github.com/ravindu644/Droidspaces-OSS"
   },
   {
-    "repository_name": "google-labs-code/stitch-skills",
-    "repository_url": "https://github.com/google-labs-code/stitch-skills"
-  },
-  {
-    "repository_name": "jingyaogong/minimind",
-    "repository_url": "https://github.com/jingyaogong/minimind"
-  },
-  {
-    "repository_name": "mjmirza/app-store-compliance",
-    "repository_url": "https://github.com/mjmirza/app-store-compliance"
-  },
-  {
-    "repository_name": "mvanhorn/last30days-skill",
-    "repository_url": "https://github.com/mvanhorn/last30days-skill"
-  },
-  {
-    "repository_name": "nginx/nginx",
-    "repository_url": "https://github.com/nginx/nginx"
-  },
-  {
-    "repository_name": "obra/superpowers",
-    "repository_url": "https://github.com/obra/superpowers"
-  },
-  {
-    "repository_name": "openvinotoolkit/openvino",
-    "repository_url": "https://github.com/openvinotoolkit/openvino"
-  },
-  {
-    "repository_name": "toeverything/AFFiNE",
-    "repository_url": "https://github.com/toeverything/AFFiNE"
-  },
-  {
-    "repository_name": "zhouxiaoka/autoclip",
-    "repository_url": "https://github.com/zhouxiaoka/autoclip"
+    "repository_name": "thesysdev/openui",
+    "repository_url": "https://github.com/thesysdev/openui"
   }
 ]
