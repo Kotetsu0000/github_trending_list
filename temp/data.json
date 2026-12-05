@@ -1,5 +1,9 @@
 [
   {
+    "repository_name": "BitterSecurity/Decepticon",
+    "repository_url": "https://github.com/BitterSecurity/Decepticon"
+  },
+  {
     "repository_name": "ChromeDevTools/chrome-devtools-mcp",
     "repository_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
   },
