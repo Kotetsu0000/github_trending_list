@@ -1,9 +1,5 @@
 [
   {
-    "repository_name": "ArnasDon/wacrm",
-    "repository_url": "https://github.com/ArnasDon/wacrm"
-  },
-  {
     "repository_name": "BitterSecurity/Decepticon",
     "repository_url": "https://github.com/BitterSecurity/Decepticon"
   },
@@ -24,12 +20,20 @@
     "repository_url": "https://github.com/RinDig/icm-architect"
   },
   {
-    "repository_name": "andrewyng/openworker",
-    "repository_url": "https://github.com/andrewyng/openworker"
+    "repository_name": "avelino/awesome-go",
+    "repository_url": "https://github.com/avelino/awesome-go"
   },
   {
     "repository_name": "bitcoin/bitcoin",
     "repository_url": "https://github.com/bitcoin/bitcoin"
+  },
+  {
+    "repository_name": "flectar/mail",
+    "repository_url": "https://github.com/flectar/mail"
+  },
+  {
+    "repository_name": "jackwener/OpenCLI",
+    "repository_url": "https://github.com/jackwener/OpenCLI"
   },
   {
     "repository_name": "jesdga95/basalt",
@@ -40,8 +44,20 @@
     "repository_url": "https://github.com/jundot/omlx"
   },
   {
+    "repository_name": "lukasz-madon/awesome-remote-job",
+    "repository_url": "https://github.com/lukasz-madon/awesome-remote-job"
+  },
+  {
+    "repository_name": "magnitudedev/magnitude",
+    "repository_url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
     "repository_name": "thesysdev/openui",
     "repository_url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "repository_name": "tt-a1i/archify",
+    "repository_url": "https://github.com/tt-a1i/archify"
   },
   {
     "repository_name": "unslothai/unsloth",
