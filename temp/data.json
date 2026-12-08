@@ -8,28 +8,32 @@
     "repository_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
   },
   {
-    "repository_name": "Infisical/infisical",
-    "repository_url": "https://github.com/Infisical/infisical"
-  },
-  {
-    "repository_name": "Niko1221/Strata",
-    "repository_url": "https://github.com/Niko1221/Strata"
-  },
-  {
     "repository_name": "RinDig/icm-architect",
     "repository_url": "https://github.com/RinDig/icm-architect"
   },
   {
-    "repository_name": "avelino/awesome-go",
-    "repository_url": "https://github.com/avelino/awesome-go"
+    "repository_name": "andrewyng/openworker",
+    "repository_url": "https://github.com/andrewyng/openworker"
   },
   {
-    "repository_name": "bitcoin/bitcoin",
-    "repository_url": "https://github.com/bitcoin/bitcoin"
+    "repository_name": "elastic/elasticsearch",
+    "repository_url": "https://github.com/elastic/elasticsearch"
   },
   {
-    "repository_name": "flectar/mail",
-    "repository_url": "https://github.com/flectar/mail"
+    "repository_name": "fluxcd/flux2",
+    "repository_url": "https://github.com/fluxcd/flux2"
+  },
+  {
+    "repository_name": "goharbor/harbor",
+    "repository_url": "https://github.com/goharbor/harbor"
+  },
+  {
+    "repository_name": "grafana/loki",
+    "repository_url": "https://github.com/grafana/loki"
+  },
+  {
+    "repository_name": "helm/helm",
+    "repository_url": "https://github.com/helm/helm"
   },
   {
     "repository_name": "jackwener/OpenCLI",
@@ -40,27 +44,43 @@
     "repository_url": "https://github.com/jesdga95/basalt"
   },
   {
-    "repository_name": "jundot/omlx",
-    "repository_url": "https://github.com/jundot/omlx"
-  },
-  {
-    "repository_name": "lukasz-madon/awesome-remote-job",
-    "repository_url": "https://github.com/lukasz-madon/awesome-remote-job"
-  },
-  {
     "repository_name": "magnitudedev/magnitude",
     "repository_url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "repository_name": "nodejs/node",
+    "repository_url": "https://github.com/nodejs/node"
+  },
+  {
+    "repository_name": "prettier/prettier",
+    "repository_url": "https://github.com/prettier/prettier"
+  },
+  {
+    "repository_name": "prometheus/prometheus",
+    "repository_url": "https://github.com/prometheus/prometheus"
+  },
+  {
+    "repository_name": "rancher/rancher",
+    "repository_url": "https://github.com/rancher/rancher"
+  },
+  {
+    "repository_name": "rohitg00/ai-engineering-from-scratch",
+    "repository_url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+  },
+  {
+    "repository_name": "ruvnet/ruflo",
+    "repository_url": "https://github.com/ruvnet/ruflo"
   },
   {
     "repository_name": "thesysdev/openui",
     "repository_url": "https://github.com/thesysdev/openui"
   },
   {
-    "repository_name": "tt-a1i/archify",
-    "repository_url": "https://github.com/tt-a1i/archify"
-  },
-  {
     "repository_name": "unslothai/unsloth",
     "repository_url": "https://github.com/unslothai/unsloth"
+  },
+  {
+    "repository_name": "zeux/meshoptimizer",
+    "repository_url": "https://github.com/zeux/meshoptimizer"
   }
 ]
