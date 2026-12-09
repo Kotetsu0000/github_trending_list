@@ -4,83 +4,47 @@
     "repository_url": "https://github.com/BitterSecurity/Decepticon"
   },
   {
-    "repository_name": "ChromeDevTools/chrome-devtools-mcp",
-    "repository_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    "repository_name": "PurpleDoubleD/locally-uncensored",
+    "repository_url": "https://github.com/PurpleDoubleD/locally-uncensored"
   },
   {
-    "repository_name": "RinDig/icm-architect",
-    "repository_url": "https://github.com/RinDig/icm-architect"
-  },
-  {
-    "repository_name": "andrewyng/openworker",
-    "repository_url": "https://github.com/andrewyng/openworker"
+    "repository_name": "XiaomingX/ai-money-maker-handbook",
+    "repository_url": "https://github.com/XiaomingX/ai-money-maker-handbook"
   },
   {
     "repository_name": "elastic/elasticsearch",
     "repository_url": "https://github.com/elastic/elasticsearch"
   },
   {
-    "repository_name": "fluxcd/flux2",
-    "repository_url": "https://github.com/fluxcd/flux2"
+    "repository_name": "ethanplusai/sellbird",
+    "repository_url": "https://github.com/ethanplusai/sellbird"
   },
   {
-    "repository_name": "goharbor/harbor",
-    "repository_url": "https://github.com/goharbor/harbor"
+    "repository_name": "hindsightai/hindsight",
+    "repository_url": "https://github.com/hindsightai/hindsight"
   },
   {
-    "repository_name": "grafana/loki",
-    "repository_url": "https://github.com/grafana/loki"
-  },
-  {
-    "repository_name": "helm/helm",
-    "repository_url": "https://github.com/helm/helm"
-  },
-  {
-    "repository_name": "jackwener/OpenCLI",
-    "repository_url": "https://github.com/jackwener/OpenCLI"
-  },
-  {
-    "repository_name": "jesdga95/basalt",
-    "repository_url": "https://github.com/jesdga95/basalt"
+    "repository_name": "langbot-app/LangBot",
+    "repository_url": "https://github.com/langbot-app/LangBot"
   },
   {
     "repository_name": "magnitudedev/magnitude",
     "repository_url": "https://github.com/magnitudedev/magnitude"
   },
   {
-    "repository_name": "nodejs/node",
-    "repository_url": "https://github.com/nodejs/node"
-  },
-  {
-    "repository_name": "prettier/prettier",
-    "repository_url": "https://github.com/prettier/prettier"
-  },
-  {
-    "repository_name": "prometheus/prometheus",
-    "repository_url": "https://github.com/prometheus/prometheus"
+    "repository_name": "mksglu/context-mode",
+    "repository_url": "https://github.com/mksglu/context-mode"
   },
   {
     "repository_name": "rancher/rancher",
     "repository_url": "https://github.com/rancher/rancher"
   },
   {
-    "repository_name": "rohitg00/ai-engineering-from-scratch",
-    "repository_url": "https://github.com/rohitg00/ai-engineering-from-scratch"
-  },
-  {
     "repository_name": "ruvnet/ruflo",
     "repository_url": "https://github.com/ruvnet/ruflo"
   },
   {
-    "repository_name": "thesysdev/openui",
-    "repository_url": "https://github.com/thesysdev/openui"
-  },
-  {
     "repository_name": "unslothai/unsloth",
     "repository_url": "https://github.com/unslothai/unsloth"
-  },
-  {
-    "repository_name": "zeux/meshoptimizer",
-    "repository_url": "https://github.com/zeux/meshoptimizer"
   }
 ]
