@@ -1,23 +1,31 @@
 [
   {
+    "repository_name": "DietrichGebert/ponytail",
+    "repository_url": "https://github.com/DietrichGebert/ponytail"
+  },
+  {
+    "repository_name": "KKKKhazix/khazix-skills",
+    "repository_url": "https://github.com/KKKKhazix/khazix-skills"
+  },
+  {
+    "repository_name": "MervinPraison/PraisonAI",
+    "repository_url": "https://github.com/MervinPraison/PraisonAI"
+  },
+  {
     "repository_name": "MiniMax-AI/minimax-code",
     "repository_url": "https://github.com/MiniMax-AI/minimax-code"
   },
   {
-    "repository_name": "NousResearch/hermes-agent",
-    "repository_url": "https://github.com/NousResearch/hermes-agent"
-  },
-  {
-    "repository_name": "PurpleDoubleD/locally-uncensored",
-    "repository_url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    "repository_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "repository_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
   },
   {
     "repository_name": "XiaomingX/ai-money-maker-handbook",
     "repository_url": "https://github.com/XiaomingX/ai-money-maker-handbook"
   },
   {
-    "repository_name": "elastic/elasticsearch",
-    "repository_url": "https://github.com/elastic/elasticsearch"
+    "repository_name": "cloudflare/security-audit-skill",
+    "repository_url": "https://github.com/cloudflare/security-audit-skill"
   },
   {
     "repository_name": "forcedotcom/sf-skills",
@@ -36,12 +44,16 @@
     "repository_url": "https://github.com/langbot-app/LangBot"
   },
   {
-    "repository_name": "magnitudedev/magnitude",
-    "repository_url": "https://github.com/magnitudedev/magnitude"
-  },
-  {
     "repository_name": "mksglu/context-mode",
     "repository_url": "https://github.com/mksglu/context-mode"
+  },
+  {
+    "repository_name": "weave-os/router",
+    "repository_url": "https://github.com/weave-os/router"
+  },
+  {
+    "repository_name": "xtool-org/xtool",
+    "repository_url": "https://github.com/xtool-org/xtool"
   },
   {
     "repository_name": "zed-industries/gpui",
