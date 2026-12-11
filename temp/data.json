@@ -1,7 +1,11 @@
 [
   {
-    "repository_name": "BitterSecurity/Decepticon",
-    "repository_url": "https://github.com/BitterSecurity/Decepticon"
+    "repository_name": "MiniMax-AI/minimax-code",
+    "repository_url": "https://github.com/MiniMax-AI/minimax-code"
+  },
+  {
+    "repository_name": "NousResearch/hermes-agent",
+    "repository_url": "https://github.com/NousResearch/hermes-agent"
   },
   {
     "repository_name": "PurpleDoubleD/locally-uncensored",
@@ -16,12 +20,16 @@
     "repository_url": "https://github.com/elastic/elasticsearch"
   },
   {
-    "repository_name": "ethanplusai/sellbird",
-    "repository_url": "https://github.com/ethanplusai/sellbird"
+    "repository_name": "forcedotcom/sf-skills",
+    "repository_url": "https://github.com/forcedotcom/sf-skills"
   },
   {
     "repository_name": "hindsightai/hindsight",
     "repository_url": "https://github.com/hindsightai/hindsight"
+  },
+  {
+    "repository_name": "koala73/worldmonitor",
+    "repository_url": "https://github.com/koala73/worldmonitor"
   },
   {
     "repository_name": "langbot-app/LangBot",
@@ -36,15 +44,7 @@
     "repository_url": "https://github.com/mksglu/context-mode"
   },
   {
-    "repository_name": "rancher/rancher",
-    "repository_url": "https://github.com/rancher/rancher"
-  },
-  {
-    "repository_name": "ruvnet/ruflo",
-    "repository_url": "https://github.com/ruvnet/ruflo"
-  },
-  {
-    "repository_name": "unslothai/unsloth",
-    "repository_url": "https://github.com/unslothai/unsloth"
+    "repository_name": "zed-industries/gpui",
+    "repository_url": "https://github.com/zed-industries/gpui"
   }
 ]
