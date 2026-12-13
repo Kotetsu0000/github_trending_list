@@ -1,23 +1,31 @@
 [
   {
-    "repository_name": "BaaRai/ARTEX",
-    "repository_url": "https://github.com/BaaRai/ARTEX"
-  },
-  {
-    "repository_name": "CopilotKit/OpenBot",
-    "repository_url": "https://github.com/CopilotKit/OpenBot"
+    "repository_name": "AlexsJones/llmfit",
+    "repository_url": "https://github.com/AlexsJones/llmfit"
   },
   {
     "repository_name": "DietrichGebert/ponytail",
     "repository_url": "https://github.com/DietrichGebert/ponytail"
   },
   {
+    "repository_name": "KeygraphHQ/shannon",
+    "repository_url": "https://github.com/KeygraphHQ/shannon"
+  },
+  {
+    "repository_name": "MervinPraison/PraisonAI",
+    "repository_url": "https://github.com/MervinPraison/PraisonAI"
+  },
+  {
     "repository_name": "NousResearch/hermes-agent",
     "repository_url": "https://github.com/NousResearch/hermes-agent"
   },
   {
-    "repository_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "repository_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    "repository_name": "abhinavxd/libredesk",
+    "repository_url": "https://github.com/abhinavxd/libredesk"
+  },
+  {
+    "repository_name": "antoniaci/blackbird",
+    "repository_url": "https://github.com/antoniaci/blackbird"
   },
   {
     "repository_name": "cloudflare/security-audit-skill",
@@ -28,23 +36,15 @@
     "repository_url": "https://github.com/koala73/worldmonitor"
   },
   {
-    "repository_name": "langbot-app/LangBot",
-    "repository_url": "https://github.com/langbot-app/LangBot"
-  },
-  {
     "repository_name": "mksglu/context-mode",
     "repository_url": "https://github.com/mksglu/context-mode"
   },
   {
+    "repository_name": "shiyu-coder/Kronos",
+    "repository_url": "https://github.com/shiyu-coder/Kronos"
+  },
+  {
     "repository_name": "twobirdsfly/Hentai-Park",
     "repository_url": "https://github.com/twobirdsfly/Hentai-Park"
-  },
-  {
-    "repository_name": "weave-os/router",
-    "repository_url": "https://github.com/weave-os/router"
-  },
-  {
-    "repository_name": "zed-industries/gpui",
-    "repository_url": "https://github.com/zed-industries/gpui"
   }
 ]
