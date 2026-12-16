@@ -4,12 +4,20 @@
     "repository_url": "https://github.com/BitterSecurity/Decepticon"
   },
   {
-    "repository_name": "NousResearch/hermes-agent",
-    "repository_url": "https://github.com/NousResearch/hermes-agent"
+    "repository_name": "Zaneris/passenger",
+    "repository_url": "https://github.com/Zaneris/passenger"
+  },
+  {
+    "repository_name": "aquasecurity/trivy",
+    "repository_url": "https://github.com/aquasecurity/trivy"
   },
   {
     "repository_name": "danieldaeschle/rusty-teams",
     "repository_url": "https://github.com/danieldaeschle/rusty-teams"
+  },
+  {
+    "repository_name": "gofiber/fiber",
+    "repository_url": "https://github.com/gofiber/fiber"
   },
   {
     "repository_name": "heygen-com/hyperframes",
@@ -20,27 +28,23 @@
     "repository_url": "https://github.com/horizon-rust/horizon"
   },
   {
+    "repository_name": "jamwithai/production-agentic-rag-course",
+    "repository_url": "https://github.com/jamwithai/production-agentic-rag-course"
+  },
+  {
     "repository_name": "mattpocock/skills",
     "repository_url": "https://github.com/mattpocock/skills"
-  },
-  {
-    "repository_name": "mksglu/context-mode",
-    "repository_url": "https://github.com/mksglu/context-mode"
-  },
-  {
-    "repository_name": "obra/superpowers",
-    "repository_url": "https://github.com/obra/superpowers"
   },
   {
     "repository_name": "openai/plugins",
     "repository_url": "https://github.com/openai/plugins"
   },
   {
-    "repository_name": "shiyu-coder/Kronos",
-    "repository_url": "https://github.com/shiyu-coder/Kronos"
+    "repository_name": "shanraisshan/claude-code-best-practice",
+    "repository_url": "https://github.com/shanraisshan/claude-code-best-practice"
   },
   {
-    "repository_name": "twobirdsfly/Hentai-Park",
-    "repository_url": "https://github.com/twobirdsfly/Hentai-Park"
+    "repository_name": "vllm-project/vllm-ascend",
+    "repository_url": "https://github.com/vllm-project/vllm-ascend"
   }
 ]
