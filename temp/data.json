@@ -12,6 +12,10 @@
     "repository_url": "https://github.com/aquasecurity/trivy"
   },
   {
+    "repository_name": "commaai/openpilot",
+    "repository_url": "https://github.com/commaai/openpilot"
+  },
+  {
     "repository_name": "danieldaeschle/rusty-teams",
     "repository_url": "https://github.com/danieldaeschle/rusty-teams"
   },
@@ -20,20 +24,16 @@
     "repository_url": "https://github.com/gofiber/fiber"
   },
   {
-    "repository_name": "heygen-com/hyperframes",
-    "repository_url": "https://github.com/heygen-com/hyperframes"
-  },
-  {
-    "repository_name": "horizon-rust/horizon",
-    "repository_url": "https://github.com/horizon-rust/horizon"
-  },
-  {
-    "repository_name": "jamwithai/production-agentic-rag-course",
-    "repository_url": "https://github.com/jamwithai/production-agentic-rag-course"
+    "repository_name": "google-gemini/gemini-skills",
+    "repository_url": "https://github.com/google-gemini/gemini-skills"
   },
   {
     "repository_name": "mattpocock/skills",
     "repository_url": "https://github.com/mattpocock/skills"
+  },
+  {
+    "repository_name": "obra/superpowers",
+    "repository_url": "https://github.com/obra/superpowers"
   },
   {
     "repository_name": "openai/plugins",
@@ -42,9 +42,5 @@
   {
     "repository_name": "shanraisshan/claude-code-best-practice",
     "repository_url": "https://github.com/shanraisshan/claude-code-best-practice"
-  },
-  {
-    "repository_name": "vllm-project/vllm-ascend",
-    "repository_url": "https://github.com/vllm-project/vllm-ascend"
   }
 ]
