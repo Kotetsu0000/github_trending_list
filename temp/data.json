@@ -1,11 +1,11 @@
 [
   {
-    "repository_name": "BitterSecurity/Decepticon",
-    "repository_url": "https://github.com/BitterSecurity/Decepticon"
+    "repository_name": "Leonxlnx/cinetic",
+    "repository_url": "https://github.com/Leonxlnx/cinetic"
   },
   {
-    "repository_name": "Zaneris/passenger",
-    "repository_url": "https://github.com/Zaneris/passenger"
+    "repository_name": "NVIDIA/physicsnemo",
+    "repository_url": "https://github.com/NVIDIA/physicsnemo"
   },
   {
     "repository_name": "aquasecurity/trivy",
@@ -16,12 +16,8 @@
     "repository_url": "https://github.com/commaai/openpilot"
   },
   {
-    "repository_name": "danieldaeschle/rusty-teams",
-    "repository_url": "https://github.com/danieldaeschle/rusty-teams"
-  },
-  {
-    "repository_name": "gofiber/fiber",
-    "repository_url": "https://github.com/gofiber/fiber"
+    "repository_name": "fastrepl/anarlog",
+    "repository_url": "https://github.com/fastrepl/anarlog"
   },
   {
     "repository_name": "google-gemini/gemini-skills",
@@ -40,7 +36,19 @@
     "repository_url": "https://github.com/openai/plugins"
   },
   {
+    "repository_name": "php/php-src",
+    "repository_url": "https://github.com/php/php-src"
+  },
+  {
     "repository_name": "shanraisshan/claude-code-best-practice",
     "repository_url": "https://github.com/shanraisshan/claude-code-best-practice"
+  },
+  {
+    "repository_name": "unitycatalog/unitycatalog",
+    "repository_url": "https://github.com/unitycatalog/unitycatalog"
+  },
+  {
+    "repository_name": "vllm-project/vllm-ascend",
+    "repository_url": "https://github.com/vllm-project/vllm-ascend"
   }
 ]
