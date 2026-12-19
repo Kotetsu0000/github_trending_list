@@ -1,5 +1,17 @@
 [
   {
+    "repository_name": "0x4m4/hexstrike-ai",
+    "repository_url": "https://github.com/0x4m4/hexstrike-ai"
+  },
+  {
+    "repository_name": "HKUDS/Vibe-Trading",
+    "repository_url": "https://github.com/HKUDS/Vibe-Trading"
+  },
+  {
+    "repository_name": "HiveForensics-AI/knolo-core",
+    "repository_url": "https://github.com/HiveForensics-AI/knolo-core"
+  },
+  {
     "repository_name": "Leonxlnx/cinetic",
     "repository_url": "https://github.com/Leonxlnx/cinetic"
   },
@@ -8,8 +20,8 @@
     "repository_url": "https://github.com/NVIDIA/physicsnemo"
   },
   {
-    "repository_name": "aquasecurity/trivy",
-    "repository_url": "https://github.com/aquasecurity/trivy"
+    "repository_name": "antirez/ds4",
+    "repository_url": "https://github.com/antirez/ds4"
   },
   {
     "repository_name": "commaai/openpilot",
@@ -24,31 +36,23 @@
     "repository_url": "https://github.com/google-gemini/gemini-skills"
   },
   {
+    "repository_name": "google/GNM",
+    "repository_url": "https://github.com/google/GNM"
+  },
+  {
+    "repository_name": "immich-app/immich",
+    "repository_url": "https://github.com/immich-app/immich"
+  },
+  {
     "repository_name": "mattpocock/skills",
     "repository_url": "https://github.com/mattpocock/skills"
   },
   {
-    "repository_name": "obra/superpowers",
-    "repository_url": "https://github.com/obra/superpowers"
+    "repository_name": "seemoo-lab/openhaystack",
+    "repository_url": "https://github.com/seemoo-lab/openhaystack"
   },
   {
-    "repository_name": "openai/plugins",
-    "repository_url": "https://github.com/openai/plugins"
-  },
-  {
-    "repository_name": "php/php-src",
-    "repository_url": "https://github.com/php/php-src"
-  },
-  {
-    "repository_name": "shanraisshan/claude-code-best-practice",
-    "repository_url": "https://github.com/shanraisshan/claude-code-best-practice"
-  },
-  {
-    "repository_name": "unitycatalog/unitycatalog",
-    "repository_url": "https://github.com/unitycatalog/unitycatalog"
-  },
-  {
-    "repository_name": "vllm-project/vllm-ascend",
-    "repository_url": "https://github.com/vllm-project/vllm-ascend"
+    "repository_name": "sickn33/agentic-awesome-skills",
+    "repository_url": "https://github.com/sickn33/agentic-awesome-skills"
   }
 ]
