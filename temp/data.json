@@ -1,11 +1,7 @@
 [
   {
-    "repository_name": "0x4m4/hexstrike-ai",
-    "repository_url": "https://github.com/0x4m4/hexstrike-ai"
-  },
-  {
-    "repository_name": "HKUDS/Vibe-Trading",
-    "repository_url": "https://github.com/HKUDS/Vibe-Trading"
+    "repository_name": "1jehuang/jcode",
+    "repository_url": "https://github.com/1jehuang/jcode"
   },
   {
     "repository_name": "HiveForensics-AI/knolo-core",
@@ -16,24 +12,32 @@
     "repository_url": "https://github.com/Leonxlnx/cinetic"
   },
   {
-    "repository_name": "NVIDIA/physicsnemo",
-    "repository_url": "https://github.com/NVIDIA/physicsnemo"
+    "repository_name": "SnailSploit/Claude-Red",
+    "repository_url": "https://github.com/SnailSploit/Claude-Red"
+  },
+  {
+    "repository_name": "ZigZagBoi1/V14.00-v14.23-Research",
+    "repository_url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research"
+  },
+  {
+    "repository_name": "ag-ui-protocol/ag-ui",
+    "repository_url": "https://github.com/ag-ui-protocol/ag-ui"
   },
   {
     "repository_name": "antirez/ds4",
     "repository_url": "https://github.com/antirez/ds4"
   },
   {
-    "repository_name": "commaai/openpilot",
-    "repository_url": "https://github.com/commaai/openpilot"
+    "repository_name": "debpalash/VoiceStudio",
+    "repository_url": "https://github.com/debpalash/VoiceStudio"
   },
   {
     "repository_name": "fastrepl/anarlog",
     "repository_url": "https://github.com/fastrepl/anarlog"
   },
   {
-    "repository_name": "google-gemini/gemini-skills",
-    "repository_url": "https://github.com/google-gemini/gemini-skills"
+    "repository_name": "google-research/harness2",
+    "repository_url": "https://github.com/google-research/harness2"
   },
   {
     "repository_name": "google/GNM",
@@ -44,12 +48,8 @@
     "repository_url": "https://github.com/immich-app/immich"
   },
   {
-    "repository_name": "mattpocock/skills",
-    "repository_url": "https://github.com/mattpocock/skills"
-  },
-  {
-    "repository_name": "seemoo-lab/openhaystack",
-    "repository_url": "https://github.com/seemoo-lab/openhaystack"
+    "repository_name": "openhackai/OpenHack",
+    "repository_url": "https://github.com/openhackai/OpenHack"
   },
   {
     "repository_name": "sickn33/agentic-awesome-skills",
