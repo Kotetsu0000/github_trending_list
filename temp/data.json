@@ -8,12 +8,8 @@
     "repository_url": "https://github.com/HKUDS/Vibe-Trading"
   },
   {
-    "repository_name": "HiveForensics-AI/knolo-core",
-    "repository_url": "https://github.com/HiveForensics-AI/knolo-core"
-  },
-  {
-    "repository_name": "HuskerMinion/techo5",
-    "repository_url": "https://github.com/HuskerMinion/techo5"
+    "repository_name": "Jakubantalik/transitions.dev",
+    "repository_url": "https://github.com/Jakubantalik/transitions.dev"
   },
   {
     "repository_name": "Leonxlnx/cinetic",
@@ -24,43 +20,67 @@
     "repository_url": "https://github.com/MengTo/Skills"
   },
   {
+    "repository_name": "NVIDIA/NOCA",
+    "repository_url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
     "repository_name": "NVIDIA/garak",
     "repository_url": "https://github.com/NVIDIA/garak"
   },
   {
-    "repository_name": "ZhuLinsen/daily_stock_analysis",
-    "repository_url": "https://github.com/ZhuLinsen/daily_stock_analysis"
-  },
-  {
-    "repository_name": "affaan-m/ECC",
-    "repository_url": "https://github.com/affaan-m/ECC"
-  },
-  {
-    "repository_name": "debpalash/VoiceStudio",
-    "repository_url": "https://github.com/debpalash/VoiceStudio"
+    "repository_name": "alibaba/open-code-review",
+    "repository_url": "https://github.com/alibaba/open-code-review"
   },
   {
     "repository_name": "deepseek-ai/3FS",
     "repository_url": "https://github.com/deepseek-ai/3FS"
   },
   {
+    "repository_name": "earendil-works/pi",
+    "repository_url": "https://github.com/earendil-works/pi"
+  },
+  {
     "repository_name": "fastrepl/anarlog",
     "repository_url": "https://github.com/fastrepl/anarlog"
+  },
+  {
+    "repository_name": "google-research/harness2",
+    "repository_url": "https://github.com/google-research/harness2"
   },
   {
     "repository_name": "google/GNM",
     "repository_url": "https://github.com/google/GNM"
   },
   {
+    "repository_name": "google/skills",
+    "repository_url": "https://github.com/google/skills"
+  },
+  {
+    "repository_name": "hacksider/Deep-Live-Cam",
+    "repository_url": "https://github.com/hacksider/Deep-Live-Cam"
+  },
+  {
+    "repository_name": "kalil0321/reverse-api-engineer",
+    "repository_url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "repository_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "repository_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  {
     "repository_name": "openhackai/OpenHack",
     "repository_url": "https://github.com/openhackai/OpenHack"
   },
   {
-    "repository_name": "scenario-labs/skills",
-    "repository_url": "https://github.com/scenario-labs/skills"
-  },
-  {
     "repository_name": "sickn33/agentic-awesome-skills",
     "repository_url": "https://github.com/sickn33/agentic-awesome-skills"
+  },
+  {
+    "repository_name": "twbs/bootstrap",
+    "repository_url": "https://github.com/twbs/bootstrap"
+  },
+  {
+    "repository_name": "vitejs/vite",
+    "repository_url": "https://github.com/vitejs/vite"
   }
 ]
