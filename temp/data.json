@@ -1,94 +1,74 @@
 [
   {
+    "repository_name": "BerriAI/litellm",
+    "repository_url": "https://github.com/BerriAI/litellm"
+  },
+  {
     "repository_name": "NVIDIA/NOCA",
     "repository_url": "https://github.com/NVIDIA/NOCA"
+  },
+  {
+    "repository_name": "Thysrael/Horizon",
+    "repository_url": "https://github.com/Thysrael/Horizon"
   },
   {
     "repository_name": "alibaba/open-code-review",
     "repository_url": "https://github.com/alibaba/open-code-review"
   },
   {
-    "repository_name": "apache/kafka",
-    "repository_url": "https://github.com/apache/kafka"
+    "repository_name": "anthropics/sandbox-runtime",
+    "repository_url": "https://github.com/anthropics/sandbox-runtime"
   },
   {
-    "repository_name": "appwrite/appwrite",
-    "repository_url": "https://github.com/appwrite/appwrite"
-  },
-  {
-    "repository_name": "dmlc/xgboost",
-    "repository_url": "https://github.com/dmlc/xgboost"
+    "repository_name": "anthropics/skills",
+    "repository_url": "https://github.com/anthropics/skills"
   },
   {
     "repository_name": "earendil-works/pi",
     "repository_url": "https://github.com/earendil-works/pi"
   },
   {
-    "repository_name": "electron/electron",
-    "repository_url": "https://github.com/electron/electron"
+    "repository_name": "f/prompts.chat",
+    "repository_url": "https://github.com/f/prompts.chat"
   },
   {
-    "repository_name": "eslint/eslint",
-    "repository_url": "https://github.com/eslint/eslint"
+    "repository_name": "fastrepl/anarlog",
+    "repository_url": "https://github.com/fastrepl/anarlog"
   },
   {
-    "repository_name": "evanw/esbuild",
-    "repository_url": "https://github.com/evanw/esbuild"
+    "repository_name": "google-gemini/demolab",
+    "repository_url": "https://github.com/google-gemini/demolab"
   },
   {
-    "repository_name": "gohugoio/hugo",
-    "repository_url": "https://github.com/gohugoio/hugo"
+    "repository_name": "google/skills",
+    "repository_url": "https://github.com/google/skills"
   },
   {
-    "repository_name": "golang/go",
-    "repository_url": "https://github.com/golang/go"
+    "repository_name": "hacksider/Deep-Live-Cam",
+    "repository_url": "https://github.com/hacksider/Deep-Live-Cam"
   },
   {
     "repository_name": "kalil0321/reverse-api-engineer",
     "repository_url": "https://github.com/kalil0321/reverse-api-engineer"
   },
   {
-    "repository_name": "keycloak/keycloak",
-    "repository_url": "https://github.com/keycloak/keycloak"
-  },
-  {
-    "repository_name": "mlflow/mlflow",
-    "repository_url": "https://github.com/mlflow/mlflow"
-  },
-  {
-    "repository_name": "mongodb/mongo",
-    "repository_url": "https://github.com/mongodb/mongo"
-  },
-  {
-    "repository_name": "mrdoob/three.js",
-    "repository_url": "https://github.com/mrdoob/three.js"
-  },
-  {
-    "repository_name": "n8n-io/n8n",
-    "repository_url": "https://github.com/n8n-io/n8n"
-  },
-  {
     "repository_name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "repository_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
   },
   {
-    "repository_name": "pydantic/pydantic",
-    "repository_url": "https://github.com/pydantic/pydantic"
+    "repository_name": "pingdotgg/t3code",
+    "repository_url": "https://github.com/pingdotgg/t3code"
   },
   {
-    "repository_name": "ruvnet/RuView",
-    "repository_url": "https://github.com/ruvnet/RuView"
+    "repository_name": "pydantic/monty",
+    "repository_url": "https://github.com/pydantic/monty"
   },
   {
-    "repository_name": "solidjs/solid",
-    "repository_url": "https://github.com/solidjs/solid"
+    "repository_name": "stablyai/orca",
+    "repository_url": "https://github.com/stablyai/orca"
   },
   {
-    "repository_name": "sveltejs/svelte",
-    "repository_url": "https://github.com/sveltejs/svelte"
-  },
-  {
-    "repository_name": "vllm-project/vllm",
-    "repository_url": "https://github.com/vllm-project/vllm"
+    "repository_name": "x119/OpenIHU",
+    "repository_url": "https://github.com/x119/OpenIHU"
   }
 ]
