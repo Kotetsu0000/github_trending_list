@@ -1,59 +1,43 @@
 [
   {
+    "repository_name": "0x0funky/agent-sprite-forge",
+    "repository_url": "https://github.com/0x0funky/agent-sprite-forge"
+  },
+  {
     "repository_name": "BerriAI/litellm",
     "repository_url": "https://github.com/BerriAI/litellm"
   },
   {
-    "repository_name": "DenisSergeevitch/ex-ussr-kinship-research",
-    "repository_url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research"
-  },
-  {
-    "repository_name": "NVIDIA/NOCA",
-    "repository_url": "https://github.com/NVIDIA/NOCA"
-  },
-  {
-    "repository_name": "Thysrael/Horizon",
-    "repository_url": "https://github.com/Thysrael/Horizon"
+    "repository_name": "Gamer92000/echo-dot-assist",
+    "repository_url": "https://github.com/Gamer92000/echo-dot-assist"
   },
   {
     "repository_name": "alibaba/open-code-review",
     "repository_url": "https://github.com/alibaba/open-code-review"
   },
   {
-    "repository_name": "anthropics/sandbox-runtime",
-    "repository_url": "https://github.com/anthropics/sandbox-runtime"
+    "repository_name": "armanlife/arman-vpn-client",
+    "repository_url": "https://github.com/armanlife/arman-vpn-client"
   },
   {
-    "repository_name": "anthropics/skills",
-    "repository_url": "https://github.com/anthropics/skills"
+    "repository_name": "ccch1mneyyy/dsh-Go",
+    "repository_url": "https://github.com/ccch1mneyyy/dsh-Go"
   },
   {
-    "repository_name": "earendil-works/pi",
-    "repository_url": "https://github.com/earendil-works/pi"
-  },
-  {
-    "repository_name": "f/prompts.chat",
-    "repository_url": "https://github.com/f/prompts.chat"
-  },
-  {
-    "repository_name": "fastrepl/anarlog",
-    "repository_url": "https://github.com/fastrepl/anarlog"
+    "repository_name": "ccch1mneyyy/dsh-TUI",
+    "repository_url": "https://github.com/ccch1mneyyy/dsh-TUI"
   },
   {
     "repository_name": "google-gemini/demolab",
     "repository_url": "https://github.com/google-gemini/demolab"
   },
   {
-    "repository_name": "google/skills",
-    "repository_url": "https://github.com/google/skills"
-  },
-  {
-    "repository_name": "hacksider/Deep-Live-Cam",
-    "repository_url": "https://github.com/hacksider/Deep-Live-Cam"
-  },
-  {
     "repository_name": "kalil0321/reverse-api-engineer",
     "repository_url": "https://github.com/kalil0321/reverse-api-engineer"
+  },
+  {
+    "repository_name": "mlflow/mlflow",
+    "repository_url": "https://github.com/mlflow/mlflow"
   },
   {
     "repository_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -68,11 +52,7 @@
     "repository_url": "https://github.com/pydantic/monty"
   },
   {
-    "repository_name": "stablyai/orca",
-    "repository_url": "https://github.com/stablyai/orca"
-  },
-  {
-    "repository_name": "x119/OpenIHU",
-    "repository_url": "https://github.com/x119/OpenIHU"
+    "repository_name": "thesysdev/openui",
+    "repository_url": "https://github.com/thesysdev/openui"
   }
 ]
