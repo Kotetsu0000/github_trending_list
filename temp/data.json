@@ -4,8 +4,16 @@
     "repository_url": "https://github.com/0x0funky/agent-sprite-forge"
   },
   {
-    "repository_name": "RxinnotRstar/Rxinns-video-museum",
-    "repository_url": "https://github.com/RxinnotRstar/Rxinns-video-museum"
+    "repository_name": "HeyPuter/everything",
+    "repository_url": "https://github.com/HeyPuter/everything"
+  },
+  {
+    "repository_name": "NVIDIA/warp",
+    "repository_url": "https://github.com/NVIDIA/warp"
+  },
+  {
+    "repository_name": "Panniantong/Agent-Reach",
+    "repository_url": "https://github.com/Panniantong/Agent-Reach"
   },
   {
     "repository_name": "Thysrael/Horizon",
@@ -16,18 +24,6 @@
     "repository_url": "https://github.com/agegr/pi-web"
   },
   {
-    "repository_name": "alibaba/open-code-review",
-    "repository_url": "https://github.com/alibaba/open-code-review"
-  },
-  {
-    "repository_name": "anthropics/claude-code-action",
-    "repository_url": "https://github.com/anthropics/claude-code-action"
-  },
-  {
-    "repository_name": "future-agi/future-agi",
-    "repository_url": "https://github.com/future-agi/future-agi"
-  },
-  {
     "repository_name": "google-gemini/demolab",
     "repository_url": "https://github.com/google-gemini/demolab"
   },
@@ -36,16 +32,12 @@
     "repository_url": "https://github.com/google/or-tools"
   },
   {
-    "repository_name": "kalil0321/reverse-api-engineer",
-    "repository_url": "https://github.com/kalil0321/reverse-api-engineer"
+    "repository_name": "lusor-ai/lusor",
+    "repository_url": "https://github.com/lusor-ai/lusor"
   },
   {
-    "repository_name": "meta/astryx",
-    "repository_url": "https://github.com/meta/astryx"
-  },
-  {
-    "repository_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "repository_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    "repository_name": "openai/whisper",
+    "repository_url": "https://github.com/openai/whisper"
   },
   {
     "repository_name": "opendatalab/MinerU",
@@ -54,9 +46,5 @@
   {
     "repository_name": "sergebulaev/linkedin-skills",
     "repository_url": "https://github.com/sergebulaev/linkedin-skills"
-  },
-  {
-    "repository_name": "thesysdev/openui",
-    "repository_url": "https://github.com/thesysdev/openui"
   }
 ]
