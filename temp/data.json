@@ -4,8 +4,8 @@
     "repository_url": "https://github.com/0x0funky/agent-sprite-forge"
   },
   {
-    "repository_name": "HeyPuter/everything",
-    "repository_url": "https://github.com/HeyPuter/everything"
+    "repository_name": "BitterSecurity/Decepticon",
+    "repository_url": "https://github.com/BitterSecurity/Decepticon"
   },
   {
     "repository_name": "NVIDIA/warp",
@@ -20,24 +20,12 @@
     "repository_url": "https://github.com/Thysrael/Horizon"
   },
   {
-    "repository_name": "agegr/pi-web",
-    "repository_url": "https://github.com/agegr/pi-web"
-  },
-  {
-    "repository_name": "google-gemini/demolab",
-    "repository_url": "https://github.com/google-gemini/demolab"
-  },
-  {
     "repository_name": "google/or-tools",
     "repository_url": "https://github.com/google/or-tools"
   },
   {
     "repository_name": "lusor-ai/lusor",
     "repository_url": "https://github.com/lusor-ai/lusor"
-  },
-  {
-    "repository_name": "openai/whisper",
-    "repository_url": "https://github.com/openai/whisper"
   },
   {
     "repository_name": "opendatalab/MinerU",
@@ -48,7 +36,7 @@
     "repository_url": "https://github.com/sergebulaev/linkedin-skills"
   },
   {
-    "repository_name": "yushui2022/Moltskin-Browser",
-    "repository_url": "https://github.com/yushui2022/Moltskin-Browser"
+    "repository_name": "thisnick/agent-wechat",
+    "repository_url": "https://github.com/thisnick/agent-wechat"
   }
 ]
