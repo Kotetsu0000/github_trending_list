@@ -8,8 +8,12 @@
     "repository_url": "https://github.com/BitterSecurity/Decepticon"
   },
   {
-    "repository_name": "NVIDIA/warp",
-    "repository_url": "https://github.com/NVIDIA/warp"
+    "repository_name": "HeyPuter/everything",
+    "repository_url": "https://github.com/HeyPuter/everything"
+  },
+  {
+    "repository_name": "NousResearch/hermes-agent",
+    "repository_url": "https://github.com/NousResearch/hermes-agent"
   },
   {
     "repository_name": "Panniantong/Agent-Reach",
@@ -20,27 +24,23 @@
     "repository_url": "https://github.com/Thysrael/Horizon"
   },
   {
-    "repository_name": "google/or-tools",
-    "repository_url": "https://github.com/google/or-tools"
+    "repository_name": "infiniflow/ragflow",
+    "repository_url": "https://github.com/infiniflow/ragflow"
   },
   {
-    "repository_name": "lusor-ai/lusor",
-    "repository_url": "https://github.com/lusor-ai/lusor"
+    "repository_name": "mattpocock/skills",
+    "repository_url": "https://github.com/mattpocock/skills"
   },
   {
-    "repository_name": "opendatalab/MinerU",
-    "repository_url": "https://github.com/opendatalab/MinerU"
+    "repository_name": "pbakaus/impeccable",
+    "repository_url": "https://github.com/pbakaus/impeccable"
   },
   {
-    "repository_name": "sergebulaev/linkedin-skills",
-    "repository_url": "https://github.com/sergebulaev/linkedin-skills"
+    "repository_name": "shinyobjectz/raea",
+    "repository_url": "https://github.com/shinyobjectz/raea"
   },
   {
     "repository_name": "thisnick/agent-wechat",
     "repository_url": "https://github.com/thisnick/agent-wechat"
-  },
-  {
-    "repository_name": "yushui2022/Moltskin-Browser",
-    "repository_url": "https://github.com/yushui2022/Moltskin-Browser"
   }
 ]
