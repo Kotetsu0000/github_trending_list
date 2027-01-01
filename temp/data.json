@@ -1,46 +1,62 @@
 [
   {
-    "repository_name": "0x0funky/agent-sprite-forge",
-    "repository_url": "https://github.com/0x0funky/agent-sprite-forge"
+    "repository_name": "AlexsJones/llmfit",
+    "repository_url": "https://github.com/AlexsJones/llmfit"
+  },
+  {
+    "repository_name": "DavidHDev/react-bits",
+    "repository_url": "https://github.com/DavidHDev/react-bits"
   },
   {
     "repository_name": "KeygraphHQ/shannon",
     "repository_url": "https://github.com/KeygraphHQ/shannon"
   },
   {
-    "repository_name": "OpenBMB/MiniCPM-o",
-    "repository_url": "https://github.com/OpenBMB/MiniCPM-o"
+    "repository_name": "LadybirdBrowser/ladybird",
+    "repository_url": "https://github.com/LadybirdBrowser/ladybird"
   },
   {
-    "repository_name": "bytedance/deer-flow",
-    "repository_url": "https://github.com/bytedance/deer-flow"
+    "repository_name": "NVIDIA/SkillEvaluator",
+    "repository_url": "https://github.com/NVIDIA/SkillEvaluator"
+  },
+  {
+    "repository_name": "OpenBMB/MiniCPM-o",
+    "repository_url": "https://github.com/OpenBMB/MiniCPM-o"
   },
   {
     "repository_name": "firecrawl/firecrawl",
     "repository_url": "https://github.com/firecrawl/firecrawl"
   },
   {
+    "repository_name": "google/osv-scanner",
+    "repository_url": "https://github.com/google/osv-scanner"
+  },
+  {
     "repository_name": "hatchet-dev/hatchet",
     "repository_url": "https://github.com/hatchet-dev/hatchet"
+  },
+  {
+    "repository_name": "huggingface/speech-to-speech",
+    "repository_url": "https://github.com/huggingface/speech-to-speech"
   },
   {
     "repository_name": "mattpocock/skills",
     "repository_url": "https://github.com/mattpocock/skills"
   },
   {
-    "repository_name": "opendatalab/MinerU",
-    "repository_url": "https://github.com/opendatalab/MinerU"
-  },
-  {
     "repository_name": "physicsdolphin/nv-uefi-unlocker",
     "repository_url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
   },
   {
-    "repository_name": "shinyobjectz/raea",
-    "repository_url": "https://github.com/shinyobjectz/raea"
-  },
-  {
     "repository_name": "soxoj/maigret",
     "repository_url": "https://github.com/soxoj/maigret"
+  },
+  {
+    "repository_name": "t8y2/motty",
+    "repository_url": "https://github.com/t8y2/motty"
+  },
+  {
+    "repository_name": "unslothai/unsloth",
+    "repository_url": "https://github.com/unslothai/unsloth"
   }
 ]
