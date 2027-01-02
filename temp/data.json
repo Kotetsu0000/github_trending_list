@@ -4,14 +4,6 @@
     "repository_url": "https://github.com/AlexsJones/llmfit"
   },
   {
-    "repository_name": "DavidHDev/react-bits",
-    "repository_url": "https://github.com/DavidHDev/react-bits"
-  },
-  {
-    "repository_name": "KeygraphHQ/shannon",
-    "repository_url": "https://github.com/KeygraphHQ/shannon"
-  },
-  {
     "repository_name": "LadybirdBrowser/ladybird",
     "repository_url": "https://github.com/LadybirdBrowser/ladybird"
   },
@@ -20,36 +12,44 @@
     "repository_url": "https://github.com/NVIDIA/SkillEvaluator"
   },
   {
-    "repository_name": "OpenBMB/MiniCPM-o",
-    "repository_url": "https://github.com/OpenBMB/MiniCPM-o"
+    "repository_name": "anefzaoui/misterdownloadmanager",
+    "repository_url": "https://github.com/anefzaoui/misterdownloadmanager"
   },
   {
     "repository_name": "firecrawl/firecrawl",
     "repository_url": "https://github.com/firecrawl/firecrawl"
   },
   {
-    "repository_name": "google/osv-scanner",
-    "repository_url": "https://github.com/google/osv-scanner"
-  },
-  {
     "repository_name": "hatchet-dev/hatchet",
     "repository_url": "https://github.com/hatchet-dev/hatchet"
-  },
-  {
-    "repository_name": "huggingface/speech-to-speech",
-    "repository_url": "https://github.com/huggingface/speech-to-speech"
   },
   {
     "repository_name": "mattpocock/skills",
     "repository_url": "https://github.com/mattpocock/skills"
   },
   {
+    "repository_name": "monicahq/monica",
+    "repository_url": "https://github.com/monicahq/monica"
+  },
+  {
     "repository_name": "physicsdolphin/nv-uefi-unlocker",
     "repository_url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
   },
   {
+    "repository_name": "shinyobjectz/raea",
+    "repository_url": "https://github.com/shinyobjectz/raea"
+  },
+  {
     "repository_name": "soxoj/maigret",
     "repository_url": "https://github.com/soxoj/maigret"
+  },
+  {
+    "repository_name": "stanfordnlp/dspy",
+    "repository_url": "https://github.com/stanfordnlp/dspy"
+  },
+  {
+    "repository_name": "storytold/craft-anything",
+    "repository_url": "https://github.com/storytold/craft-anything"
   },
   {
     "repository_name": "t8y2/motty",
